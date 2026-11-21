@@ -14,8 +14,8 @@ Existing data protection and action authorization still apply.
 
 ## Harness Version
 
-- Shared installation: Harness `0.87.0` from commit `6b5457634cd30ebf12a2d598bc5cfbf7d30ff068` (tag `v0.87.0`), installed 2026-11-17 under `C:/Users/mps19/.agents/skills`.
-- Five-skill contract SHA-256: `996be1469755f85b9e6653967d987a3b744ecdc624a1b277ae33a2a39ba4d9be`.
+- Shared installation: Harness `0.99.0` from tag `v0.99.0` (`365c279f2e18c13c3ebdc735b6161373d3d882d9`), installed `2026-11-21` under `C:/Users/mps19/.agents/skills`.
+- Five-skill contract SHA-256: `7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415`.
 - Surfaces: the PRD Shape track is one of `web`, `app`, `agent`, `tool`, `content`; release targets and presence surfaces follow `delivery-harness/references/surface-catalog.md`. External setup and Measurement Sources belong in `docs/DEPLOYMENT.md`, which does not exist yet because no deployment is configured; the activation record is retired.
 - Resolve `delivery-harness/` references, `--skill-dir` and `--skills-root` from the shared installation.
 - Preserve unresolved bindings, product approvals, original PLAN/RUN pins and their evidence. This adoption does not resume a RUN.
@@ -46,12 +46,12 @@ The delivery flow binds stage slots, not fixed skill names. This table binds the
 
 | Slot | Stage | Bound skill | Pinned SHA-256 |
 | --- | --- | --- | --- |
-| ui_design | approved Product Definition → UI intake, directions, HiFi, approval | `ui-design-builder` | `2792374b8f40acfc495a0234450d47dd1851a9c7cd2bf4f0baf3df12fef8d369` |
+| ui_design | approved Product Definition → UI intake, directions, HiFi, approval | `ui-design-builder` | `8dca8e36153997df1be8ea773fdcbae3e74ca46024d4ea0e34156358bed19926` |
 | style_integration | approved PRD and selected direction → page theme and connected HiFi target | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
-| design_compilation | frozen design-system pair | `design-system-compiler` | `062c907d061a213c3579afaa2fb9018e2eb0cb2958a4f4a4caa47833326f8cbf` |
+| design_compilation | frozen design-system pair | `design-system-compiler` | `38a86c405eac548c88438dbb43e1829fedcd7c771b72be71b82bdc6596004e4b` |
 | frontend_implementation | implementation missions | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
 | ui_quality_verification | authorized HiFi review / consolidated UI acceptance | `impeccable` | `97f6246cccf374eb70b50b6b759e97a2a56b4bf8937489a259b32da5a161c7b7` |
-| code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `b94331db016bb3a2143a7815e41d70c13036cb7866c8b33235fb03db4ed9a5d0` |
+| code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `fed3492c43b54a2b7aef8029e952f8c6481f4b4ae111b799076fd103ad084fd3` |
 
 All six slots were resolved on 2026-11-05 with the owner-approved installed-skill defaults; the seed instructions below are retained for future re-binds. Before managed work, observe the installed skill trees, show the exact choices and side effects to the owner, then replace each required stage slot with one skill name and its full-tree SHA-256. The `code_security_verification` slot is the exception: it binds `delivery-harness/references/security-review.md` with the SHA-256 of that file, not a separate skill. `pending` in both cells is allowed only outside the checked stage. Product Definition uses `--stage product-definition`; UI authoring uses `--stage ui-design`; compilation uses `--stage design-compilation`; a proven headless/backend-only scope uses `--stage backend`. Omit `--stage` for full UI delivery or unknown applicability. Recheck at every stage change; a stage result never authorizes a later stage. `frontend-design` is external and supports visual direction/frontend authoring only; do not claim compilation, conformance, or read-only modes it does not define. The pinned `impeccable` profile needs separate authorization for its side effects (`delivery-harness/references/verification-gates.md`); it is not a Harness read-only reviewer. `delivery-harness/scripts/check_skill_bindings.py` rejects unresolved, fenced, duplicate, malformed, missing, or drifted bindings. The security reviewer dispatched through `code_security_verification` receives no implementation or lifecycle authority.
 

@@ -31,6 +31,10 @@ No application code changed, so application tests and browser checks are not app
 No artifact class was introduced; generated logs and receipts stay outside the repository. Existing ignore rules remain unchanged.
 Commit identity is retained in the external per-checkout receipt, rather than a self-referencing commit.
 
+| Change / request | Reason and affected scope | Commit / evidence | Verification and remaining work |
+| --- | --- | --- | --- |
+| 2026-11-21 Harness 0.99.0 bundle adoption | Shared Harness bundle only. Previous digest `996be1469755f85b9e6653967d987a3b744ecdc624a1b277ae33a2a39ba4d9be`. | `v0.99.0` at `365c279f2e18c13c3ebdc735b6161373d3d882d9`. Five-skill digest `7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415`. | 3 prior-release rows updated, 3 rows retained. Template stale (`fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0`). Review the retained binding and template findings before the affected stage. |
+
 ## 2026-10-07 — Harness 0.62.3 context entry
 
 The owner requested the update across the GitHub folders. UI impact: none; direct maintenance by one parent writer.
@@ -67,16 +71,16 @@ block and restate no RUN state. The block grants nothing and is not a second
 state source.
 
 ```text
-Repository / branch / HEAD / dirty paths: worker-manager, harness-0.80.0-adoption; observed HEAD 22ad7505611f7c9882c6b07a51be56f61fa47cab (the pin commit, the commit before this rewrite) with 0 dirty paths when this block was written; the commit that stores this block and the document-sync refresh after it are not named here, because the block and the snapshot both hash this file; branch cut from main 9ce2b6971797394d1d1c4250a0dc2cac2ad97441 (equal to origin/main); local commits in order 22ad750 (pins), then this Epic commit and the baseline commit; local branch only, main and origin untouched, not pushed
-Stage and skill: direct bundle adoption per delivery-harness/references/bundle-adoption.md plus the handoff documentation audit, no PLAN/RUN; delivery-harness 0.83.1 shared installation, loaded session identity unobserved
-Inputs consumed (path + hash or revision): installed VERSION 0.83.1; five-skill contract ba059a530aded6f33c5d20b43c1eed3b922ed1308c7f995c98b8752015d881fb recomputed with harness_contract.py, matching the parent brief; source commit cacd22ba296a1f7b93b5e803545d47bc88a704a6, tag v0.83.1; previous repo digest 6194d32aa30231387ff523021deba92223884c4f0ddd49bb68455239a392b8cb (0.80.0); installer backup C:/Users/mps19/.agents/skill-backups/product-delivery-harness/20261109-105424; installed templates under C:/Users/mps19/.agents/skills/delivery-harness/assets/templates (PROJECT_AGENTS 9e7ea3b6…, EPIC 6c7e3f7e…); AGENTS.md blob 15dba075… (after the pin commit) and this Epic blob 9c9ebf93… (pre-write); parent briefs COMMON.md and groups.md in the scratchpad briefs-consumers folder (given verbatim, unhashed)
-Template audit: current by meaning; template sha256 9e7ea3b6430bcc394fdb2a186a62c0a2ef10b0e24d78943c0a8b65594a6ff3c7 (unchanged since 0.79.0), VERSION 0.83.1, bundle digest ba059a530aded6f33c5d20b43c1eed3b922ed1308c7f995c98b8752015d881fb, loaded identity unknown; configure_project_context.py --root . --check --merge-agents exit 1, status proposal_required, applied_additions empty, proposed_additions Behavior Specs (not applicable, no docs/product package or feature files, left out); unresolved divergences Runtime Boundary, Harness Version, Required Reading, Skill Bindings and Deployment are retained local text as judged in the 0.79.0 adoption; no .gitattributes exists here and none was seeded
+Repository / branch / HEAD / dirty paths: C:/Users/mps19/Documents/GitHub/worker-manager / refs/heads/main / reviewed base 2e9bc21868095fd23db7bd14e0a775be5ee562f8 / adoption scope AGENTS.md, docs/epics/EPIC-harness-0.61-context-sync.md.
+Stage and skill: Direct Harness bundle adoption between rounds.
+Inputs consumed (path + hash or revision): v0.99.0 at 365c279f2e18c13c3ebdc735b6161373d3d882d9; previous tag v0.87.0 at 6b5457634cd30ebf12a2d598bc5cfbf7d30ff068.
+Template audit (current | stale | unknown): stale; template sha256 fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0; VERSION 0.99.0; bundle 7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415; loaded identity unknown.
 Approvals in force (gate, owner, date, candidate): parent-directed local atomic documentation commits on harness-0.80.0-adoption (2026-11-09); the 2026-11-07 owner decision (Jacky) that re-pinned ui-design-builder and security-review.md to the 0.79.0 trees; no push, tag, deployment, installation, release or product approval
-Done and verified (command, exit code): harness_contract.py exit 0 (VERSION 0.83.1, digest ba059a53…); check_skill_bindings.py --agents-md AGENTS.md --previous-skill-dir <installer backup> exit 1 on the first run with one previous_release finding (ui-design-builder de1a24c0… to 9a7144a7…; the installer backup differs from the installed tree only in scripts/hifi_matrix_capture.py), re-pinned, then exit 0; no owner_pin row; configure_project_context.py --root . --check --merge-agents exit 1, judged as in Template audit; stale-version git grep for 0.79.0, 359be684, b3187e48 and tag pending outside docs/epics and docs/goal found only docs/document-sync.json, refreshed by the baseline commit; line endings preserved byte-for-byte (AGENTS.md CRLF; this Epic LF)
-Remaining: no PRD package, docs/goal state, CI workflow, docs/DEPLOYMENT.md or .gitattributes exists here and none was created; the docs/document-sync.json baseline refresh follows in the next commit
-Blocked / waiting (gate name or owner decision): parent review, push and landing of this adoption branch; no other gate
-Next action (one command or one owner decision): the parent reviews harness-0.80.0-adoption and lands it on main (push stays with the parent)
-Next owner (skill or human): parent session, then human owner
+Done and verified (command, exit code): Released Git blobs and installed digest match. Binding classification completed. 3 prior-release rows updated, 3 rows retained.
+Remaining: Review the retained binding and template findings before the affected stage.
+Blocked / waiting (gate name or owner decision): Any existing product gates remain in their source records.
+Next action (one command or one owner decision): Review the remaining adoption findings.
+Next owner (skill or human): Project parent.
 ```
 
 ## 2026-11-05 — Harness 0.76.0 skill-binding adoption (owner-approved)
