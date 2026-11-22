@@ -34,6 +34,7 @@ Commit identity is retained in the external per-checkout receipt, rather than a 
 | Change / request | Reason and affected scope | Commit / evidence | Verification and remaining work |
 | --- | --- | --- | --- |
 | 2026-11-21 Harness 0.99.0 bundle adoption | Shared Harness bundle only. Previous digest `996be1469755f85b9e6653967d987a3b744ecdc624a1b277ae33a2a39ba4d9be`. | `v0.99.0` at `365c279f2e18c13c3ebdc735b6161373d3d882d9`. Five-skill digest `7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415`. | 3 prior-release rows updated, 3 rows retained. Template stale (`fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0`). Review the retained binding and template findings before the affected stage. |
+| 2026-11-22 Harness 1.0.0 bundle adoption | Shared Harness bundle only. Previous digest `7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415`. | `v1.0.0` at `c9f1ad721aa932411067b3ad0558e6fcc1fae14e`. Five-skill digest `6129dc024c4692ff358789600980871f41634b8bd89ee3db5847f9aa6934659c`. | 2 prior-release rows updated, 4 rows retained. Template stale (`fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0`). Review the retained binding and template findings before the affected stage. |
 
 ## 2026-10-07 — Harness 0.62.3 context entry
 
@@ -71,12 +72,12 @@ block and restate no RUN state. The block grants nothing and is not a second
 state source.
 
 ```text
-Repository / branch / HEAD / dirty paths: C:/Users/mps19/Documents/GitHub/worker-manager / refs/heads/main / reviewed base 2e9bc21868095fd23db7bd14e0a775be5ee562f8 / adoption scope AGENTS.md, docs/epics/EPIC-harness-0.61-context-sync.md.
+Repository / branch / HEAD / dirty paths: C:/Users/mps19/Documents/GitHub/worker-manager / refs/heads/main / reviewed base 71bc2447b5ae73806700db707b399f967442e977 / adoption scope AGENTS.md, docs/epics/EPIC-harness-0.61-context-sync.md.
 Stage and skill: Direct Harness bundle adoption between rounds.
-Inputs consumed (path + hash or revision): v0.99.0 at 365c279f2e18c13c3ebdc735b6161373d3d882d9; previous tag v0.87.0 at 6b5457634cd30ebf12a2d598bc5cfbf7d30ff068.
-Template audit (current | stale | unknown): stale; template sha256 fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0; VERSION 0.99.0; bundle 7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415; loaded identity unknown.
+Inputs consumed (path + hash or revision): v1.0.0 at c9f1ad721aa932411067b3ad0558e6fcc1fae14e; previous tag v0.99.0 at 365c279f2e18c13c3ebdc735b6161373d3d882d9.
+Template audit (current | stale | unknown): stale; template sha256 fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0; VERSION 1.0.0; bundle 6129dc024c4692ff358789600980871f41634b8bd89ee3db5847f9aa6934659c; loaded identity unknown.
 Approvals in force (gate, owner, date, candidate): parent-directed local atomic documentation commits on harness-0.80.0-adoption (2026-11-09); the 2026-11-07 owner decision (Jacky) that re-pinned ui-design-builder and security-review.md to the 0.79.0 trees; no push, tag, deployment, installation, release or product approval
-Done and verified (command, exit code): Released Git blobs and installed digest match. Binding classification completed. 3 prior-release rows updated, 3 rows retained.
+Done and verified (command, exit code): Released Git blobs and installed digest match. Binding classification completed. 2 prior-release rows updated, 4 rows retained.
 Remaining: Review the retained binding and template findings before the affected stage.
 Blocked / waiting (gate name or owner decision): Any existing product gates remain in their source records.
 Next action (one command or one owner decision): Review the remaining adoption findings.

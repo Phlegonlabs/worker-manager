@@ -14,8 +14,8 @@ Existing data protection and action authorization still apply.
 
 ## Harness Version
 
-- Shared installation: Harness `0.99.0` from tag `v0.99.0` (`365c279f2e18c13c3ebdc735b6161373d3d882d9`), installed `2026-11-21` under `C:/Users/mps19/.agents/skills`.
-- Five-skill contract SHA-256: `7c7fd09963d0f14d5b0be9e64bd5c933142789651d9ac4bb53653d7932713415`.
+- Shared installation: Harness `1.0.0` from tag `v1.0.0` (`c9f1ad721aa932411067b3ad0558e6fcc1fae14e`), installed `2026-11-22` under `C:/Users/mps19/.agents/skills`.
+- Five-skill contract SHA-256: `6129dc024c4692ff358789600980871f41634b8bd89ee3db5847f9aa6934659c`.
 - Surfaces: the PRD Shape track is one of `web`, `app`, `agent`, `tool`, `content`; release targets and presence surfaces follow `delivery-harness/references/surface-catalog.md`. External setup and Measurement Sources belong in `docs/DEPLOYMENT.md`, which does not exist yet because no deployment is configured; the activation record is retired.
 - Resolve `delivery-harness/` references, `--skill-dir` and `--skills-root` from the shared installation.
 - Preserve unresolved bindings, product approvals, original PLAN/RUN pins and their evidence. This adoption does not resume a RUN.
@@ -46,9 +46,9 @@ The delivery flow binds stage slots, not fixed skill names. This table binds the
 
 | Slot | Stage | Bound skill | Pinned SHA-256 |
 | --- | --- | --- | --- |
-| ui_design | approved Product Definition → UI intake, directions, HiFi, approval | `ui-design-builder` | `8dca8e36153997df1be8ea773fdcbae3e74ca46024d4ea0e34156358bed19926` |
+| ui_design | approved Product Definition → UI intake, directions, HiFi, approval | `ui-design-builder` | `30bdcbdda9eff598ebb1d469c793abaa886156cbc06358e6555048af4fa9dde8` |
 | style_integration | approved PRD and selected direction → page theme and connected HiFi target | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
-| design_compilation | frozen design-system pair | `design-system-compiler` | `38a86c405eac548c88438dbb43e1829fedcd7c771b72be71b82bdc6596004e4b` |
+| design_compilation | frozen design-system pair | `design-system-compiler` | `317fb456680bd4ad13354996b6f6891ce187f926e478e04221d30754bee69f41` |
 | frontend_implementation | implementation missions | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
 | ui_quality_verification | authorized HiFi review / consolidated UI acceptance | `impeccable` | `97f6246cccf374eb70b50b6b759e97a2a56b4bf8937489a259b32da5a161c7b7` |
 | code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `fed3492c43b54a2b7aef8029e952f8c6481f4b4ae111b799076fd103ad084fd3` |
