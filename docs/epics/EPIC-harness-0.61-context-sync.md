@@ -73,15 +73,15 @@ block and restate no RUN state. The block grants nothing and is not a second
 state source.
 
 ```text
-Repository / branch / HEAD / dirty paths: C:/Users/mps19/Documents/GitHub/worker-manager / refs/heads/main / reviewed base 71bc2447b5ae73806700db707b399f967442e977 / adoption scope AGENTS.md, docs/epics/EPIC-harness-0.61-context-sync.md.
+Repository / branch / HEAD / dirty paths: C:/Users/mps19/Documents/GitHub/worker-manager / refs/heads/main / reviewed base a6aa108a5c92de98dd710dfad5b27a8e996713a0 / adoption scope AGENTS.md, docs/epics/EPIC-harness-0.61-context-sync.md, docs/document-sync.json.
 Stage and skill: Direct Harness bundle adoption between rounds.
-Inputs consumed (path + hash or revision): v1.0.0 at c9f1ad721aa932411067b3ad0558e6fcc1fae14e; previous tag v0.99.0 at 365c279f2e18c13c3ebdc735b6161373d3d882d9.
-Template audit (current | stale | unknown): stale; template sha256 fafc1f21f2529099fcc0a41ba4a7a3c4fcb1a6ed963ad07821c96d46870d87c0; VERSION 1.0.0; bundle 6129dc024c4692ff358789600980871f41634b8bd89ee3db5847f9aa6934659c; loaded identity unknown.
-Approvals in force (gate, owner, date, candidate): parent-directed local atomic documentation commits on harness-0.80.0-adoption (2026-11-09); the 2026-11-07 owner decision (Jacky) that re-pinned ui-design-builder and security-review.md to the 0.79.0 trees; no push, tag, deployment, installation, release or product approval
-Done and verified (command, exit code): Released Git blobs and installed digest match. Binding classification completed. 2 prior-release rows updated, 4 rows retained.
-Remaining: Review the retained binding and template findings before the affected stage.
+Inputs consumed (path + hash or revision): v1.6.1 at cb19d071fe118157a67c71eff11c8c54f4c2d4e7; previous tag v1.0.0 at c9f1ad721aa932411067b3ad0558e6fcc1fae14e.
+Template audit (current | stale | unknown): stale; template sha256 a0cc53723130e3eddf2827069ace0465d12923904d2d88cc8573262b2c893f32; VERSION 1.6.1; bundle 4f80f1ccf1c2e6bdd474a91414a92d7f72c39ce7d2789ca3f08d12cc064fd1a3; loaded identity unknown.
+Approvals in force (gate, owner, date, candidate): owner instruction of 2026-11-23 to update every repository to the installed bundle; no product, release, deployment or security-acceptance approval is granted by this record
+Done and verified (command, exit code): adopt_bundle.py --apply exit 0. 3 prior-release binding row(s) updated, 0 owner pin(s) retained. Skill Activation rule updated.
+Remaining: The template adds sections this file lacks: Behavior Specs, Engineering Principles, Delivery Autonomy. These sections differ from the template: Runtime Boundary, Harness Version, Required Reading, Skill Bindings, Mandatory Governance Routes, Deployment.
 Blocked / waiting (gate name or owner decision): Any existing product gates remain in their source records.
-Next action (one command or one owner decision): Review the remaining adoption findings.
+Next action (one command or one owner decision): Review the template differences and decide which to merge.
 Next owner (skill or human): Project parent.
 ```
 
