@@ -4,8 +4,9 @@ This file is ready-to-use shared repository guidance. Resolve the repository's c
 
 ## Skill Activation
 
-Use this suite only when the user explicitly requests a named skill or continues its already requested workflow.
+Use this suite when the user explicitly requests a named skill, assigns delivery of an entire Epic, or continues that workflow.
 A `$skill-name` invocation or a natural-language request naming the skill qualifies; discussing a skill does not.
+“Finish this Epic” requests Harness delivery through verified closeout, including applicable PRD and UI stages. “Review this Epic’s UI” ends at UI review.
 Required checks and dependencies stay within that requested outcome. A new top-level stage needs an explicit request.
 Installed skills, seeded instructions, product documents and existing PLAN/RUN files do not activate a workflow.
 For ordinary tasks, follow effective host and repository instructions plus the user's request.
@@ -14,8 +15,8 @@ Existing data protection and action authorization still apply.
 
 ## Harness Version
 
-- Shared installation: Harness `1.0.0` from tag `v1.0.0` (`c9f1ad721aa932411067b3ad0558e6fcc1fae14e`), installed `2026-11-22` under `C:/Users/mps19/.agents/skills`.
-- Five-skill contract SHA-256: `6129dc024c4692ff358789600980871f41634b8bd89ee3db5847f9aa6934659c`.
+- Shared installation: Harness `1.6.1` from tag `v1.6.1` (`cb19d071fe118157a67c71eff11c8c54f4c2d4e7`), installed `2026-11-23` under `C:/Users/mps19/.agents/skills`.
+- Five-skill contract SHA-256: `4f80f1ccf1c2e6bdd474a91414a92d7f72c39ce7d2789ca3f08d12cc064fd1a3`.
 - Surfaces: the PRD Shape track is one of `web`, `app`, `agent`, `tool`, `content`; release targets and presence surfaces follow `delivery-harness/references/surface-catalog.md`. External setup and Measurement Sources belong in `docs/DEPLOYMENT.md`, which does not exist yet because no deployment is configured; the activation record is retired.
 - Resolve `delivery-harness/` references, `--skill-dir` and `--skills-root` from the shared installation.
 - Preserve unresolved bindings, product approvals, original PLAN/RUN pins and their evidence. This adoption does not resume a RUN.
@@ -46,12 +47,12 @@ The delivery flow binds stage slots, not fixed skill names. This table binds the
 
 | Slot | Stage | Bound skill | Pinned SHA-256 |
 | --- | --- | --- | --- |
-| ui_design | approved Product Definition → UI intake, directions, HiFi, approval | `ui-design-builder` | `30bdcbdda9eff598ebb1d469c793abaa886156cbc06358e6555048af4fa9dde8` |
+| ui_design | approved Product Definition → UI intake, directions, HiFi, approval | `ui-design-builder` | `aa164e7110e26860b6a1d72e1b50df3876748c70deffeef835d3bef7fc60ba7c` |
 | style_integration | approved PRD and selected direction → page theme and connected HiFi target | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
-| design_compilation | frozen design-system pair | `design-system-compiler` | `317fb456680bd4ad13354996b6f6891ce187f926e478e04221d30754bee69f41` |
+| design_compilation | frozen design-system pair | `design-system-compiler` | `3527edfb90b9562217aef9ae92b225044fa8cb9ebef57cc71e221eb77f81ba94` |
 | frontend_implementation | implementation missions | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
 | ui_quality_verification | authorized HiFi review / consolidated UI acceptance | `impeccable` | `97f6246cccf374eb70b50b6b759e97a2a56b4bf8937489a259b32da5a161c7b7` |
-| code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `fed3492c43b54a2b7aef8029e952f8c6481f4b4ae111b799076fd103ad084fd3` |
+| code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `efc4e497d10a77433d4088426d71e7165ef105f7b725867e907e2d0895793b79` |
 
 All six slots were resolved on 2026-11-05 with the owner-approved installed-skill defaults; the seed instructions below are retained for future re-binds. Before managed work, observe the installed skill trees, show the exact choices and side effects to the owner, then replace each required stage slot with one skill name and its full-tree SHA-256. The `code_security_verification` slot is the exception: it binds `delivery-harness/references/security-review.md` with the SHA-256 of that file, not a separate skill. `pending` in both cells is allowed only outside the checked stage. Product Definition uses `--stage product-definition`; UI authoring uses `--stage ui-design`; compilation uses `--stage design-compilation`; a proven headless/backend-only scope uses `--stage backend`. Omit `--stage` for full UI delivery or unknown applicability. Recheck at every stage change; a stage result never authorizes a later stage. `frontend-design` is external and supports visual direction/frontend authoring only; do not claim compilation, conformance, or read-only modes it does not define. The pinned `impeccable` profile needs separate authorization for its side effects (`delivery-harness/references/verification-gates.md`); it is not a Harness read-only reviewer. `delivery-harness/scripts/check_skill_bindings.py` rejects unresolved, fenced, duplicate, malformed, missing, or drifted bindings. The security reviewer dispatched through `code_security_verification` receives no implementation or lifecycle authority.
 
