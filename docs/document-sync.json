@@ -1,10 +1,10 @@
 {
   "schema": "document-sync/1",
-  "installed_digest": "4f80f1ccf1c2e6bdd474a91414a92d7f72c39ce7d2789ca3f08d12cc064fd1a3",
+  "installed_digest": "9671b4e14fc52f776561e60e00491bd93f29e8050c9f0727e6c695fee9c2d650",
   "documents": {
-    "AGENTS.md": "256380f7ac904a879433a6f720d850b02a87949395447e6d06ed86a6e0bb00ee",
+    "AGENTS.md": "dd66a229d6f75df1faaa3783f59f22c67e7e00833b0a8169633d37515c770451",
     "AGENTS.override.md": null,
-    "CLAUDE.md": "476930ad6c05e9daedb1ea1b27f7b7bb8c5173005634e3c9941ca3cf5dc4e515",
+    "CLAUDE.md": "edfe01a47eeb5bdf6ffe557e36000237afee259cec22e3920bf9105280928d39",
     "docs/DOCUMENTS.md": "0467c1c4d9537c2b7b9f6489223fcbdd08cda89569ba404191cb564f84c1ba7d",
     "docs/product/PRD.md": null,
     "docs/product/architecture.md": null,
@@ -13,6 +13,6 @@
     "docs/DEPLOYMENT.md": null,
     "docs/goal/PLAN.md": null,
     "docs/goal/RUN.md": null,
-    "docs/epics/EPIC-harness-0.61-context-sync.md": "8a4bb67f78c145667f9c21926154230d4d776f27c41b35377bac142e6070a269"
+    "docs/epics/EPIC-harness-0.61-context-sync.md": "e90cec39806b5e6dc1ed1a55e884577b8245af29fa64633541276e74d82bf291"
   }
 }
