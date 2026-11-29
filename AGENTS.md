@@ -33,8 +33,8 @@ Resolve `delivery-harness/` references against the observed installed delivery-h
 
 ## Harness Version
 
-- Shared installation: Harness `3.0.0` from tag `v3.0.0` (`990b3f427d517f6bd34538b26580c7b7f0e45643`), installed `2026-11-28` under `C:/Users/mps19/.agents/skills`.
-- Five-skill contract SHA-256: `9671b4e14fc52f776561e60e00491bd93f29e8050c9f0727e6c695fee9c2d650`.
+- Shared installation: Harness `3.1.0` from tag `v3.1.0` (`a1b35689c30d1ffb112240a4a5771f9077bacb3b`), installed `2026-11-28` under `C:/Users/mps19/.agents/skills`.
+- Five-skill contract SHA-256: `bf4f738a5a011678e58adad38e27fc608f54c9653e71f0496ef1c4330bb6bda6`.
 
 ## Runtime Boundary
 
@@ -60,7 +60,7 @@ These reading requirements apply only within an explicitly requested skill workf
 | design_compilation | frozen design-system pair | `design-system-compiler` | `b7bdd66c779be1a3385b3c58485bca3d9261cc731a8e0610825950b53215bab5` |
 | frontend_implementation | implementation missions | `frontend-design` | `fd14eb2fcb59fde11d9e75501995f1a08f21beaedf0ec407c4d44a954dd0eef3` |
 | ui_quality_verification | authorized HiFi review / consolidated UI acceptance | `impeccable` | `97f6246cccf374eb70b50b6b759e97a2a56b4bf8937489a259b32da5a161c7b7` |
-| code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `023cec897acb6cdb30dfa10cda0c4f717008ae91938fc5e91757004d1cbb1f1a` |
+| code_security_verification | fresh unified code-security review before final regression and closeout | `delivery-harness/references/security-review.md` | `76daddfbf41c19df91bef09697901d96d9da6eb8f523b6a73b5931d64bb633a2` |
 | web_platform_guidance | optional: Modern Web Guidance for HiFi authoring and frontend implementation | `pending` | `pending` |
 
 The six required slots were resolved on 2026-11-05 with the owner-approved installed-skill defaults; the optional `web_platform_guidance` slot stays `pending`. Before each stage, observe installed skill trees, obtain the owner's exact choices and side-effect authorization, and verify full-tree SHA-256 pins with `delivery-harness/scripts/check_skill_bindings.py`. `pending` is valid only outside the checked stage. The `code_security_verification` slot binds `delivery-harness/references/security-review.md` and that file's SHA-256; it grants no implementation or lifecycle authority. Use `--stage product-definition`, `--stage ui-design`, `--stage design-compilation`, or `--stage backend` for proven headless scope; omit `--stage` for full UI delivery or unknown scope. Recheck at every stage change. Impeccable is not a Harness read-only reviewer. External frontend skills grant only their documented modes; side effects require separate authorization under `delivery-harness/references/verification-gates.md`. Optional Modern Web Guidance uses `delivery-harness/scripts/modern_web_guidance.py --pin` and `delivery-harness/references/frontend-visual-inputs.md#modern-web-guidance`.
