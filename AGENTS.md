@@ -33,8 +33,8 @@ Resolve `delivery-harness/` references against the observed installed delivery-h
 
 ## Harness Version
 
-- Shared installation: Harness `3.3.0` from tag `v3.3.0` (`609f4c169717ae53bda34736e894601443472232`), installed `2026-11-29` under `C:/Users/mps19/.agents/skills`.
-- Five-skill contract SHA-256: `25a58d19454a3f3f180fab62474c82c4b8028a0e7462a78f72c395635e4d40a8`.
+- Shared installation: Harness `3.8.0` from tag `v3.8.0` (`6499525eba4ad6ce9c105328f8253b8c1ee3a665`), installed `2026-11-30` under `C:/Users/mps19/.agents/skills`.
+- Five-skill contract SHA-256: `ecc81593c60f643ad39365c9914f76dbe715dee520fc3fca4f0b384e53be21f2`.
 
 ## Runtime Boundary
 
@@ -74,6 +74,8 @@ When a principle applies, read `delivery-harness/references/engineering-principl
 - Verification: prove behavior on real artifacts, fix causes, and explain measurements.
 - Delegation: bound context and proceed within recorded authority.
 - Meta: encode repeated lessons in structure.
+
+At each stage's decision point, ask its row in `delivery-harness/references/stretch-prompts.md`: 100 times faster, larger or smaller. The answer changes the design, never the scope.
 
 ## Deployment
 
