@@ -44,6 +44,7 @@ Commit identity is retained in the external per-checkout receipt, rather than a 
 | Harness bundle adoption 3.8.1 | No product decision changed; previous digest `ecc81593c60f643ad39365c9914f76dbe715dee520fc3fca4f0b384e53be21f2` | tag commit `9cc579261b6e11a89866f08feee9fc6068a1255a`; contract digest `e2ff27f220403c982bff3b43a1502f19a9c65cbb39960c43fb54dfaa5fa7938d` | Bindings: 0 previous_release, 6 owner_pin kept, 0 drift; template verdict: pending (configure_project_context.py --check); remaining: template check, document-sync snapshot, Handoff rewrite |
 | Harness bundle adoption 4.0.1 | No product decision changed; previous digest `e2ff27f220403c982bff3b43a1502f19a9c65cbb39960c43fb54dfaa5fa7938d` | tag commit `77766b87ce43890dda84742f999109a0bd660535`; contract digest `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1` | Bindings: not checked (no --previous-skill-dir); template verdict: pending (configure_project_context.py --check); remaining: template check, document-sync snapshot, Handoff rewrite |
 | Harness bundle adoption 5.2.0 | No product decision changed; previous digest `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1` | source commit `ba48c75bd7b08167fd4cd0589dd6e93fcbc8d4c7` (no `v5.2.0` tag); contract digest `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca` | Bindings: 0 previous_release, 6 owner_pin kept, 0 drift; template verdict: no template change since 4.0.1, prior audit stands; remaining: owner pin review |
+| Harness bundle adoption 6.0.0 | No product decision changed; previous digest `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca` | tag commit `249f9a4801300ad06aaaf4855b5b37f3bfd2236e`; contract digest `a9fbe2d236d48e276a6c71ed2a213d6f54663b4157fcb0d6971e0b649594d1b2` | Bindings: 0 previous_release, 6 owner_pin kept, 0 drift; template verdict: no template change since 5.2.0 (sha256 618e2f64...), prior audit stands; document-sync adoption entries refreshed; Handoff rewritten; remaining: optional owner pin review |
 
 ## 2026-10-07 — Harness 0.62.3 context entry
 
@@ -81,12 +82,12 @@ block and restate no RUN state. The block grants nothing and is not a second
 state source.
 
 ```text
-Repository / branch / HEAD / dirty paths: worker-manager / main / Harness 5.2.0 adoption commit / none from this adoption.
-Stage and skill: Harness 5.2.0 bundle adoption (`delivery-harness` references/bundle-adoption.md) between rounds; no RUN is active.
-Inputs consumed (path + hash or revision): installed `delivery-harness` VERSION 5.2.0, source commit `ba48c75bd7b08167fd4cd0589dd6e93fcbc8d4c7` (no `v5.2.0` tag exists), five-skill contract `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca`; previous 4.0.1, contract `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1`; installer backup `20261202-042714`.
-Template audit (current | stale | unknown): the project template did not change from 4.0.1 to 5.2.0, so the prior audit stands; loaded identity unknown.
-Approvals in force (gate, owner, date, candidate): owner instruction of 2026-12-02 to update every repository to 5.2.0; prior approvals unchanged; no product, release or deployment approval granted.
-Done and verified (command, exit code): AGENTS.md install bullets and one Change Log entry updated; check_skill_bindings.py --previous-skill-dir 20261202-042714: 0 previous_release, 6 owner_pin kept; document-sync snapshot refreshed.
+Repository / branch / HEAD / dirty paths: worker-manager / main / Harness 6.0.0 adoption commit / none from this adoption.
+Stage and skill: Harness 6.0.0 bundle adoption (`delivery-harness` references/bundle-adoption.md) between rounds; no RUN is active.
+Inputs consumed (path + hash or revision): installed `delivery-harness` VERSION 6.0.0, tag `v6.0.0` (`249f9a4801300ad06aaaf4855b5b37f3bfd2236e`), five-skill contract `a9fbe2d236d48e276a6c71ed2a213d6f54663b4157fcb0d6971e0b649594d1b2`; previous 5.2.0, contract `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca`; installer backup `20261203-051303`.
+Template audit: the project template did not change from 5.2.0 to 6.0.0, so the prior audit stands; loaded identity unknown.
+Approvals in force: owner instruction of 2026-12-03 to update every repository to 6.0.0; prior approvals unchanged; no product, release or deployment approval granted.
+Done and verified: adopt_bundle.py --apply exit 0; check_skill_bindings.py --previous-skill-dir 20261203-051303: 0 previous_release, 6 owner_pin kept, 0 drift; document-sync adoption entries refreshed.
 Remaining: six owner_pin rows differ from installed trees; no dev/test/lint commands in Quick Reference (no tracked app source).
 Blocked / waiting (gate name or owner decision): none for this adoption.
 Next action (one command or one owner decision): owner decides on the owner-pin refresh.
