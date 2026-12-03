@@ -33,8 +33,8 @@ Resolve `delivery-harness/` references against the observed installed delivery-h
 
 ## Harness Version
 
-- Shared installation: Harness `4.0.1` from tag `v4.0.1` (`77766b87ce43890dda84742f999109a0bd660535`), installed `2026-12-01` under `C:/Users/mps19/.agents/skills`.
-- Five-skill contract SHA-256: `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1`.
+- Shared installation: Harness `5.2.0` from source commit `ba48c75bd7b08167fd4cd0589dd6e93fcbc8d4c7` (no `v5.2.0` tag), installed `2026-12-02` under `C:/Users/mps19/.agents/skills`.
+- Five-skill contract SHA-256: `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca`.
 
 ## Runtime Boundary
 

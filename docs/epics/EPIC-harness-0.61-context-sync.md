@@ -43,6 +43,7 @@ Commit identity is retained in the external per-checkout receipt, rather than a 
 | Harness bundle adoption 3.8.0 | No product decision changed; previous digest `25a58d19454a3f3f180fab62474c82c4b8028a0e7462a78f72c395635e4d40a8` | tag commit `6499525eba4ad6ce9c105328f8253b8c1ee3a665`; contract digest `ecc81593c60f643ad39365c9914f76dbe715dee520fc3fca4f0b384e53be21f2` | Bindings: 0 previous_release, 6 owner_pin kept, 0 drift; template verdict: current with local retentions (template sha256 `618e2f64…`, VERSION 3.8.0); adopted 100x stretch-prompts entry; retained Quick Reference, Harness Version, Skill Bindings, Required Reading and Deployment text; Behavior Specs N/A; document-sync snapshot refreshed; Handoff rewritten. No product or release change. Not pushed. |
 | Harness bundle adoption 3.8.1 | No product decision changed; previous digest `ecc81593c60f643ad39365c9914f76dbe715dee520fc3fca4f0b384e53be21f2` | tag commit `9cc579261b6e11a89866f08feee9fc6068a1255a`; contract digest `e2ff27f220403c982bff3b43a1502f19a9c65cbb39960c43fb54dfaa5fa7938d` | Bindings: 0 previous_release, 6 owner_pin kept, 0 drift; template verdict: pending (configure_project_context.py --check); remaining: template check, document-sync snapshot, Handoff rewrite |
 | Harness bundle adoption 4.0.1 | No product decision changed; previous digest `e2ff27f220403c982bff3b43a1502f19a9c65cbb39960c43fb54dfaa5fa7938d` | tag commit `77766b87ce43890dda84742f999109a0bd660535`; contract digest `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1` | Bindings: not checked (no --previous-skill-dir); template verdict: pending (configure_project_context.py --check); remaining: template check, document-sync snapshot, Handoff rewrite |
+| Harness bundle adoption 5.2.0 | No product decision changed; previous digest `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1` | source commit `ba48c75bd7b08167fd4cd0589dd6e93fcbc8d4c7` (no `v5.2.0` tag); contract digest `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca` | Bindings: 0 previous_release, 6 owner_pin kept, 0 drift; template verdict: no template change since 4.0.1, prior audit stands; remaining: owner pin review |
 
 ## 2026-10-07 — Harness 0.62.3 context entry
 
@@ -80,15 +81,15 @@ block and restate no RUN state. The block grants nothing and is not a second
 state source.
 
 ```text
-Repository / branch / HEAD / dirty paths: C:/Users/mps19/Documents/GitHub/worker-manager / refs/heads/main / Harness 4.0.1 adoption commit / adoption scope AGENTS.md, docs/epics/EPIC-harness-0.61-context-sync.md, docs/document-sync.json; no other dirty paths.
-Stage and skill: Direct Harness 4.0.1 bundle adoption between rounds; no RUN is active.
-Inputs consumed (path + hash or revision): v4.0.1 at 77766b87ce43890dda84742f999109a0bd660535, contract 9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1; previous v3.8.1 at 9cc579261b6e11a89866f08feee9fc6068a1255a, contract e2ff27f220403c982bff3b43a1502f19a9c65cbb39960c43fb54dfaa5fa7938d; installer backup 20261201-164700.
-Template audit (current | stale | unknown): the project templates did not change from 3.8.1 to 4.0.1, so the prior audit stands; loaded identity unknown.
-Approvals in force (gate, owner, date, candidate): owner instruction of 2026-12-01 to upgrade all local repos to 4.0.1; no product, release, deployment or security-acceptance approval is granted by this record.
-Done and verified (command, exit code): adopt_bundle.py --apply exit 0; owner_pin rows kept unchanged; check_document_sync.py snapshot refreshed; git diff --check clean.
+Repository / branch / HEAD / dirty paths: worker-manager / main / Harness 5.2.0 adoption commit / none from this adoption.
+Stage and skill: Harness 5.2.0 bundle adoption (`delivery-harness` references/bundle-adoption.md) between rounds; no RUN is active.
+Inputs consumed (path + hash or revision): installed `delivery-harness` VERSION 5.2.0, source commit `ba48c75bd7b08167fd4cd0589dd6e93fcbc8d4c7` (no `v5.2.0` tag exists), five-skill contract `527cb585b29ece98719454263e1de8891b2a0d762d4576ca22fc7819017e92ca`; previous 4.0.1, contract `9f53a0884792e3846e66e3737267c92358852acf27409aa5adf83c909d910ca1`; installer backup `20261202-042714`.
+Template audit (current | stale | unknown): the project template did not change from 4.0.1 to 5.2.0, so the prior audit stands; loaded identity unknown.
+Approvals in force (gate, owner, date, candidate): owner instruction of 2026-12-02 to update every repository to 5.2.0; prior approvals unchanged; no product, release or deployment approval granted.
+Done and verified (command, exit code): AGENTS.md install bullets and one Change Log entry updated; check_skill_bindings.py --previous-skill-dir 20261202-042714: 0 previous_release, 6 owner_pin kept; document-sync snapshot refreshed.
 Remaining: six owner_pin rows differ from installed trees; no dev/test/lint commands in Quick Reference (no tracked app source).
 Blocked / waiting (gate name or owner decision): none for this adoption.
-Next action (one command or one owner decision): Owner decides whether to push and whether to re-pin owner-held bindings.
+Next action (one command or one owner decision): owner decides on the owner-pin refresh.
 Next owner (skill or human): Repository owner.
 ```
 
